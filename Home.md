@@ -129,5 +129,9 @@ funciones.h
 Funcionamiento de funciones.h: Agrupa todas las funciones mencionadas anteriormente.
 
 
+4. FICHEROS:
+-------------------------------------------
+
+
 
 
