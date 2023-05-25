@@ -408,6 +408,7 @@ Funcionamiento de funciones.c
 
 4. FICHEROS:
 -------------------------------------------
+- generacion_por_tecnologias_19_20_puntos --> Fichero del cual leemos la información desde Enero de 2017 a Diciembre de 2018.
 
 - generacion_por_tecnologias_19_20_puntos --> Fichero del cual leemos la información desde Enero de 2019 a Diciembre de 2020.
 
