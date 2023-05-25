@@ -35,93 +35,93 @@ Apartado 5. Salir de la Base de Datos.
 2. FUNCIONES:
 -----------------------------------------------------------------------------
 
-void menuPrincipal(); 
+- void menuPrincipal(); 
 
 Esta función recoge y almacena toda la información relacionada con el menú de inicio.
 
-void printEnergias();
+- void printEnergias();
 
 Confirmación del usuario. (Continuar o Atras)
 
-void printTiposEnergias();
+- void printTiposEnergias();
 
 Dar la opción de seleccionar el tipo de Energía de la que desee obtener mayor información el usuario
 
-void printTiposEnergiasNoRenovables();
+- void printTiposEnergiasNoRenovables();
 
 Dar la opción de seleccionar el tipo de Energía no renovable (Combustibles Fósiles (Carbón, Fuel + Gas, Turbina de Gas, Turbina de Vapor, Ciclo Combinado, Cogeneración), Nuclear y Motores Diesel) de la que desee obtener mayor información el usuario
 
-void printCombustiblesFosiles();
+- void printCombustiblesFosiles();
 
 Dar la opción de seleccionar el tipo de Combustibles Fósiles (Carbón, Fuel + Gas, Turbina de Gas, Turbina de Vapor, Ciclo Combinado, Cogeneración) de la que desee obtener mayor información el usuario
 
-void printCarbon();
+- void printCarbon();
 
 Dar la opción de seleccionar que mas desea conocer sobre los Carbon el usuario
 
-void printFuelGas();
+- void printFuelGas();
 
 Dar la opción de seleccionar que mas desea conocer sobre los Fuel + Gas el usuario
 
-void printTurbinaGas();
+- void printTurbinaGas();
 
 Dar la opción de seleccionar que mas desea conocer sobre los Turbina de Gas el usuario
 
-void printTurbinaVapor();
+- void printTurbinaVapor();
 
 Dar la opción de seleccionar que mas desea conocer sobre los Turbina de Vapor el usuario
 
-void printCicloCombinado();
+- void printCicloCombinado();
 
 Dar la opción de seleccionar que mas desea conocer sobre los Ciclos Combinados el usuario
 
-void printNuclear();
+- void printNuclear();
 
 Dar la opción de seleccionar que mas desea conocer sobre la Energía Nuclear el usuario
 
-void printMotoresDiesel();
+- void printMotoresDiesel();
 
 Dar la opción de seleccionar que mas desea conocer sobre los motores diesel el usuario
 
-void printTiposEnergiasRenovables();
+- void printTiposEnergiasRenovables();
 
 Dar la opción de seleccionar el tipo de Energía renovable (Hidráulica, Hidroeólica, Eólica, Solar Fotovoltaica, Solar Térmica, Otras Renovables) de la que desee obtener mayor información el usuario
 
-void printHidraulica();
+- void printHidraulica();
 
 Dar la opción de seleccionar que mas desea conocer sobre la Energía Hidráulica el usuario
 
-void printHidroeolica();
+- void printHidroeolica();
 
 Dar la opción de seleccionar que mas desea conocer sobre la Energía Hidroeólica el usuario
 
-void printEolica();
+- void printEolica();
 
 Dar la opción de seleccionar que mas desea conocer sobre la Energía Eólica el usuario
 
-void printSolarFotovoltaica();
+- void printSolarFotovoltaica();
 
 Dar la opción de seleccionar que mas desea conocer sobre la Energía Solar Fotovoltaica el usuario
 
-void printSolarTermica();
+- void printSolarTermica();
 
 Dar la opción de seleccionar que mas desea conocer sobre la Energía Solar Térmica el usuario
 
-void printOtrasEnergiasRenovables();
+- void printOtrasEnergiasRenovables();
 
 Dar la opción de seleccionar que mas desea conocer sobre otras Energías Renovables el usuario
 
-void printResiduos();
+- void printResiduos();
 
 Dar la opción de seleccionar el tipo de Residuos ( Renovables o No Renovables) de la que desee obtener mayor información el usuario
 
-void printGeneracionTotal();
+- void printGeneracionTotal();
 
 Dar la opción de seleccionar que mas desea conocer sobre la Generación Total el usuario
 
  
 
-2. HEATHERS:
+3. HEATHERS:
 -------------------------------------------
 
 funciones.h
