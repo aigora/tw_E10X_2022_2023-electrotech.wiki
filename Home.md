@@ -8,22 +8,31 @@ Funcionamiento de nuestro código: Al comenzar el programa hemos diseñado un me
 Apartado 1: Tipos de Energía 2021-2022 (No Renovables, Renovables, Residuos y Generación Total)
 
 -No Renovables: Combustibles Fósiles (Carbón, Fuel + Gas, Turbina de Gas, Turbina de Vapor, Ciclo Combinado, Cogeneración), Nuclear y Motores Diesel
+
 -Renovables: Hidráulica, Hidroeólica, Eólica, Solar Fotovoltaica, Solar Térmica, Otras Renovables.
+
 -Residuos: Renovables y No Renovables.
+
 -Generación Total: suma de todas y cada una de las fuentes de generación distintas que se registran por Red Eléctrica Española (No Renovables, Renovables, Otra Renovables y Residuos)
 
 Apartado 2: Tipos de Energía 2019-2020 (No Renovables, Renovables, Residuos y Generación Total)
 
 -No Renovables: Combustibles Fósiles (Carbón, Fuel + Gas, Turbina de Gas, Turbina de Vapor, Ciclo Combinado, Cogeneración), Nuclear y Motores Diesel
+
 -Renovables: Hidráulica, Hidroeólica, Eólica, Solar Fotovoltaica, Solar Térmica, Otras Renovables.
+
 -Residuos: Renovables y No Renovables.
+
 -Generación Total:suma de todas y cada una de las fuentes de generación distintas que se registran por Red Eléctrica Española (No Renovables, Renovables, Otra Renovables y Residuos)
 
 Apartado 3: Tipos de Energía 2017-2018 (No Renovables, Renovables, Residuos y Generación Total)
 
 -No Renovables: Combustibles Fósiles (Carbón, Fuel + Gas, Turbina de Gas, Turbina de Vapor, Ciclo Combinado, Cogeneración), Nuclear y Motores Diesel
+
 -Renovables: Hidráulica, Hidroeólica, Eólica, Solar Fotovoltaica, Solar Térmica, Otras Renovables.
+
 -Residuos: Renovables y No Renovables.
+
 -Generación Total:suma de todas y cada una de las fuentes de generación distintas que se registran por Red Eléctrica Española (No Renovables, Renovables, Otra Renovables y Residuos)
 
 
