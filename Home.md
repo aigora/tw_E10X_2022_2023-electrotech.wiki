@@ -29,7 +29,7 @@ Apartado 3: Tipos de Energía 2017-2018 (No Renovables, Renovables, Residuos y G
 
 Apartado 4: Elección de una Energía de forma Aleatoria:
 
-Apartado 5: Comparación de los datos entre los tipos de Energía (2021-2022, 2019-2020)
+Apartado 5: Comparacion de datos de las energias en distintos periodos de tiempo (Mensuales y Anuales) 
 
 Apartado 6. Salir de la Base de Datos.
 
