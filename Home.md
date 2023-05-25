@@ -121,20 +121,26 @@ Dar la opción de seleccionar que mas desea conocer sobre la Generación Total e
 
  
 
-3. HEATHERS:
+3. CÓDIGO:
 -------------------------------------------
 
-funciones.h
+- funciones.h (CABECERA)
 
 Funcionamiento de funciones.h: Agrupa todas las funciones mencionadas anteriormente.
+
+- funciones.c (CÓDIGO FUENTE)
+
+Funcionamiento de funciones.c 
+
+
 
 
 4. FICHEROS:
 -------------------------------------------
 
-ÍNDICE DE RED ELÉCTRICA MES_01-01-2019_31-12-2020 --> Fichero del cual leemos la información desde Enero de 2019 a Diciembre de 2020.
+- ÍNDICE DE RED ELÉCTRICA MES_01-01-2019_31-12-2020 --> Fichero del cual leemos la información desde Enero de 2019 a Diciembre de 2020.
 
-generacion_por_tecnologias_21_22_puntos --> Fichero del cual leemos la información desde Enero de 2021 a Diciembre de 2022.
+- generacion_por_tecnologias_21_22_puntos --> Fichero del cual leemos la información desde Enero de 2021 a Diciembre de 2022.
 
 
 
