@@ -132,6 +132,12 @@ Funcionamiento de funciones.h: Agrupa todas las funciones mencionadas anteriorme
 4. FICHEROS:
 -------------------------------------------
 
+ÍNDICE DE RED ELÉCTRICA MES_01-01-2019_31-12-2020 --> Fichero del cual leemos la información desde Enero de 2019 a Diciembre de 2020.
+
+generacion_por_tecnologias_21_22_puntos --> Fichero del cual leemos la información desde Enero de 2021 a Diciembre de 2022.
+
+
+
 
 
 
