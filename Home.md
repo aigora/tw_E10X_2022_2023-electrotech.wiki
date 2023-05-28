@@ -1,4 +1,4 @@
-Bienvenido a tw_E10X_2022_2023-electrotech wiki!
+Bienvenido a tw_E10X_2022_2023-electrotech Wiki!
 
 1. ¿CÓMO FUNCIONA NUESTRO PROGRAMA?
 -------------------------------------------
