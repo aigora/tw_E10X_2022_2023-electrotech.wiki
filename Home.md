@@ -3,9 +3,11 @@ Bienvenido a tw_E10X_2022_2023-electrotech wiki!
 1. ¿CÓMO FUNCIONA NUESTRO PROGRAMA?
 -------------------------------------------
 
-Funcionamiento de nuestro código: Al comenzar el programa hemos diseñado un menú de Inicio de Sesión donde el usuario tiene la opción de poder registrarse o iniciar sesión. Para ello, el programa utiliza un fichero llamado "usuario.txt". Por cada vez que un usuario decida registrarse, este irá sumando los datos en ese fichero. Para iniciar sesión, el usuario debe de introducir su Nick y contraseña de acuerdo al registro realizado anteriormente. De serie el fichero incorpora una cuenta cuyos datos son:
+Funcionamiento de nuestro código: Al comenzar el programa hemos diseñado un menú de Inicio de Sesión donde el usuario tiene la opción de poder registrarse o iniciar sesión. Para ello, el programa utiliza un fichero llamado "usuario.txt". Por cada vez que un usuario decida registrarse, este irá sumando los datos en ese fichero. Para iniciar sesión, el usuario debe de introducir su Nick y contraseña de acuerdo al registro realizado anteriormente. De serie el fichero incorpora una cuenta cuyos datos son:\n
+
 **Usuario:** ETSIDI   
 **Contraseña:** informatica
+
 
 Tras esto, nos lleva al menú principal en el que se distinguen 5 Apartados: 
 
